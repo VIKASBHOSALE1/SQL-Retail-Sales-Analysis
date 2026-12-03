@@ -1,0 +1,41 @@
+CustomerID,CustomerName,City,CustomerSegment,SignupDate
+1,Vihaan Sharma,Nagpur,Consumer,2023-05-23
+2,Vihaan Kadam,Mumbai,Consumer,2023-02-02
+3,Aarav Patil,Kolhapur,Consumer,2024-09-08
+4,Aarav Joshi,Kolhapur,Corporate,2024-07-12
+5,Aadhya Kulkarni,Satara,Consumer,2023-01-07
+6,Sai Chavan,Aurangabad,Consumer,2023-06-09
+7,Reyansh Jadhav,Mumbai,Consumer,2023-04-10
+8,Diya Jadhav,Nagpur,Corporate,2024-04-15
+9,Riya Patil,Aurangabad,Consumer,2023-10-28
+10,Anika Jadhav,Kolhapur,Corporate,2023-02-16
+11,Ayaan Deshmukh,Mumbai,Small Business,2023-04-14
+12,Ira Deshmukh,Satara,Consumer,2024-01-09
+13,Sai Jadhav,Thane,Consumer,2023-10-01
+14,Aditya More,Nashik,Consumer,2023-09-08
+15,Sai Shinde,Aurangabad,Consumer,2024-10-17
+16,Riya Kulkarni,Thane,Corporate,2023-02-27
+17,Ayaan Sharma,Thane,Consumer,2023-03-09
+18,Reyansh More,Thane,Consumer,2024-05-26
+19,Ira Kadam,Satara,Consumer,2023-05-23
+20,Ayaan Chavan,Nagpur,Corporate,2024-03-14
+21,Meera Pawar,Thane,Consumer,2023-05-22
+22,Kiara Shinde,Mumbai,Corporate,2023-04-23
+23,Arjun Kadam,Nashik,Corporate,2024-03-08
+24,Anika Patil,Aurangabad,Consumer,2024-04-24
+25,Kiara Deshmukh,Pune,Corporate,2023-04-28
+26,Riya Deshmukh,Thane,Consumer,2024-03-21
+27,Sai Shinde,Pune,Small Business,2023-09-27
+28,Kiara Bhosale,Mumbai,Small Business,2023-11-02
+29,Kiara More,Kolhapur,Consumer,2023-06-15
+30,Riya Joshi,Pune,Consumer,2024-05-15
+31,Aarav Patil,Thane,Small Business,2023-11-11
+32,Ayaan Sharma,Kolhapur,Small Business,2023-03-22
+33,Aditya Chavan,Satara,Corporate,2024-06-29
+34,Arjun Bhosale,Satara,Small Business,2023-06-19
+35,Ishaan Joshi,Aurangabad,Small Business,2024-07-06
+36,Reyansh Chavan,Nagpur,Consumer,2024-11-18
+37,Diya Shinde,Satara,Consumer,2023-08-19
+38,Aditya Jadhav,Pune,Consumer,2023-08-24
+39,Meera Kulkarni,Pune,Consumer,2024-10-08
+40,Vivaan Kulkarni,Mumbai,Small Business,2023-12-05
