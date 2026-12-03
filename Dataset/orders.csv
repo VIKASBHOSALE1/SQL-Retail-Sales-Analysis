@@ -1,0 +1,181 @@
+OrderID,CustomerID,OrderDate,OrderStatus,SalesChannel
+1001,5,2025-09-21,Completed,Mobile App
+1002,27,2025-08-28,Processing,Online
+1003,7,2025-05-08,Completed,Mobile App
+1004,35,2025-01-08,Cancelled,Online
+1005,1,2025-07-19,Completed,Store
+1006,4,2025-01-26,Completed,Mobile App
+1007,16,2025-07-26,Completed,Mobile App
+1008,14,2025-12-09,Completed,Online
+1009,37,2025-02-21,Completed,Online
+1010,34,2025-01-05,Completed,Mobile App
+1011,14,2025-12-18,Completed,Store
+1012,36,2025-12-28,Completed,Online
+1013,24,2025-10-26,Completed,Store
+1014,16,2025-12-08,Completed,Mobile App
+1015,16,2025-05-17,Completed,Mobile App
+1016,15,2025-04-13,Shipped,Store
+1017,33,2025-07-24,Completed,Mobile App
+1018,28,2025-06-26,Shipped,Store
+1019,5,2025-12-07,Processing,Mobile App
+1020,25,2025-12-13,Shipped,Online
+1021,29,2025-12-12,Completed,Store
+1022,16,2025-12-11,Completed,Online
+1023,37,2025-04-10,Completed,Store
+1024,16,2025-03-04,Completed,Store
+1025,16,2025-11-23,Completed,Mobile App
+1026,14,2025-02-02,Completed,Store
+1027,23,2025-06-02,Shipped,Store
+1028,26,2025-03-26,Processing,Online
+1029,28,2025-03-11,Processing,Online
+1030,30,2025-06-17,Completed,Store
+1031,5,2025-11-30,Completed,Online
+1032,8,2025-10-16,Cancelled,Store
+1033,37,2025-12-13,Processing,Store
+1034,28,2025-12-05,Completed,Mobile App
+1035,34,2025-11-30,Completed,Mobile App
+1036,37,2025-11-09,Completed,Store
+1037,14,2025-07-01,Shipped,Store
+1038,16,2025-12-20,Completed,Mobile App
+1039,36,2025-06-19,Completed,Store
+1040,31,2025-05-22,Shipped,Mobile App
+1041,4,2025-10-11,Completed,Online
+1042,26,2025-09-09,Completed,Mobile App
+1043,20,2025-02-13,Cancelled,Online
+1044,7,2025-04-17,Completed,Store
+1045,5,2025-03-22,Completed,Store
+1046,35,2025-04-26,Completed,Store
+1047,30,2025-12-19,Completed,Store
+1048,15,2025-12-12,Shipped,Mobile App
+1049,12,2025-08-29,Completed,Store
+1050,7,2025-03-24,Completed,Mobile App
+1051,35,2025-08-25,Completed,Online
+1052,32,2025-03-04,Completed,Mobile App
+1053,8,2025-08-25,Cancelled,Mobile App
+1054,31,2025-05-05,Completed,Online
+1055,38,2025-12-04,Completed,Online
+1056,27,2025-01-23,Completed,Store
+1057,30,2025-01-08,Shipped,Store
+1058,26,2025-11-29,Completed,Store
+1059,7,2025-08-16,Completed,Store
+1060,19,2025-07-03,Completed,Online
+1061,40,2025-07-15,Completed,Online
+1062,23,2025-10-28,Completed,Store
+1063,19,2025-01-12,Cancelled,Mobile App
+1064,40,2025-05-09,Completed,Mobile App
+1065,9,2025-02-16,Processing,Store
+1066,22,2025-02-28,Completed,Online
+1067,26,2025-01-08,Completed,Online
+1068,15,2025-11-28,Completed,Store
+1069,35,2025-03-11,Completed,Store
+1070,16,2025-07-05,Completed,Mobile App
+1071,39,2025-01-11,Completed,Store
+1072,15,2025-06-18,Shipped,Mobile App
+1073,35,2025-05-09,Shipped,Online
+1074,16,2025-10-29,Completed,Online
+1075,33,2025-10-31,Completed,Mobile App
+1076,2,2025-02-01,Cancelled,Store
+1077,39,2025-09-29,Completed,Mobile App
+1078,7,2025-06-10,Completed,Mobile App
+1079,24,2025-03-08,Completed,Mobile App
+1080,37,2025-09-17,Completed,Mobile App
+1081,18,2025-01-15,Completed,Mobile App
+1082,14,2025-07-12,Completed,Store
+1083,10,2025-03-22,Shipped,Online
+1084,32,2025-11-07,Completed,Store
+1085,38,2025-09-07,Completed,Store
+1086,4,2025-01-04,Completed,Online
+1087,12,2025-03-08,Completed,Mobile App
+1088,5,2025-06-10,Completed,Mobile App
+1089,7,2025-05-05,Completed,Store
+1090,15,2025-06-20,Shipped,Online
+1091,23,2025-06-29,Shipped,Mobile App
+1092,5,2025-04-01,Cancelled,Mobile App
+1093,18,2025-10-30,Completed,Mobile App
+1094,4,2025-07-08,Shipped,Online
+1095,36,2025-01-22,Completed,Mobile App
+1096,22,2025-02-13,Completed,Online
+1097,34,2025-09-25,Completed,Store
+1098,36,2025-12-14,Completed,Store
+1099,26,2025-03-08,Completed,Online
+1100,28,2025-09-18,Completed,Store
+1101,7,2025-09-17,Shipped,Mobile App
+1102,10,2025-03-25,Completed,Mobile App
+1103,29,2025-04-30,Completed,Store
+1104,39,2025-03-12,Processing,Online
+1105,6,2025-04-24,Shipped,Store
+1106,24,2025-05-01,Completed,Online
+1107,31,2025-12-23,Shipped,Mobile App
+1108,4,2025-05-03,Completed,Mobile App
+1109,23,2025-05-04,Completed,Online
+1110,34,2025-10-06,Completed,Mobile App
+1111,25,2025-07-11,Completed,Online
+1112,12,2025-12-17,Completed,Mobile App
+1113,35,2025-08-31,Completed,Mobile App
+1114,24,2025-08-12,Processing,Mobile App
+1115,12,2025-10-07,Completed,Online
+1116,39,2025-08-07,Completed,Store
+1117,26,2025-07-06,Completed,Mobile App
+1118,16,2025-11-27,Completed,Store
+1119,24,2025-07-10,Completed,Online
+1120,2,2025-04-06,Completed,Store
+1121,14,2025-11-10,Completed,Store
+1122,29,2025-02-14,Shipped,Store
+1123,13,2025-03-13,Completed,Store
+1124,36,2025-03-08,Completed,Online
+1125,31,2025-09-27,Completed,Store
+1126,29,2025-08-27,Completed,Store
+1127,4,2025-03-05,Completed,Store
+1128,34,2025-05-26,Processing,Store
+1129,11,2025-10-31,Cancelled,Online
+1130,2,2025-02-11,Completed,Mobile App
+1131,20,2025-09-05,Completed,Mobile App
+1132,21,2025-06-26,Cancelled,Online
+1133,19,2025-07-16,Processing,Store
+1134,32,2025-09-21,Completed,Store
+1135,31,2025-05-27,Completed,Online
+1136,29,2025-10-09,Completed,Mobile App
+1137,22,2025-10-13,Processing,Online
+1138,22,2025-08-31,Completed,Online
+1139,33,2025-09-18,Completed,Mobile App
+1140,38,2025-10-23,Completed,Online
+1141,14,2025-07-30,Completed,Mobile App
+1142,22,2025-10-07,Completed,Mobile App
+1143,14,2025-12-20,Completed,Store
+1144,6,2025-06-27,Processing,Mobile App
+1145,38,2025-05-03,Completed,Mobile App
+1146,9,2025-01-03,Cancelled,Online
+1147,12,2025-08-02,Processing,Online
+1148,19,2025-01-20,Completed,Mobile App
+1149,35,2025-09-26,Completed,Online
+1150,13,2025-03-31,Completed,Mobile App
+1151,29,2025-05-17,Cancelled,Store
+1152,4,2025-12-08,Completed,Store
+1153,15,2025-03-10,Completed,Store
+1154,34,2025-12-27,Completed,Mobile App
+1155,10,2025-03-26,Completed,Mobile App
+1156,4,2025-10-14,Completed,Store
+1157,14,2025-10-24,Completed,Store
+1158,27,2025-07-11,Cancelled,Store
+1159,15,2025-01-02,Shipped,Store
+1160,27,2025-11-11,Shipped,Online
+1161,4,2025-05-06,Shipped,Store
+1162,21,2025-05-02,Completed,Online
+1163,28,2025-10-12,Completed,Store
+1164,10,2025-08-26,Processing,Mobile App
+1165,25,2025-12-11,Completed,Online
+1166,22,2025-06-05,Cancelled,Online
+1167,14,2025-07-23,Processing,Mobile App
+1168,31,2025-06-13,Processing,Store
+1169,13,2025-06-18,Completed,Mobile App
+1170,23,2025-03-28,Completed,Mobile App
+1171,1,2025-04-22,Completed,Store
+1172,2,2025-01-04,Completed,Store
+1173,19,2025-01-09,Completed,Mobile App
+1174,26,2025-08-24,Completed,Mobile App
+1175,25,2025-10-10,Completed,Mobile App
+1176,28,2025-11-27,Shipped,Mobile App
+1177,37,2025-09-01,Completed,Online
+1178,26,2025-02-09,Completed,Mobile App
+1179,9,2025-12-19,Shipped,Mobile App
+1180,21,2025-01-16,Completed,Store
