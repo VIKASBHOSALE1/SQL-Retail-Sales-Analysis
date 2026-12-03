@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,UnitPrice
+P001,Wireless Mouse,Electronics,799
+P002,Mechanical Keyboard,Electronics,2499
+P003,USB-C Hub,Electronics,1899
+P004,Bluetooth Speaker,Electronics,2299
+P005,Notebook Set,Stationery,299
+P006,Gel Pen Pack,Stationery,149
+P007,Office Chair,Furniture,6499
+P008,Study Desk,Furniture,5299
+P009,Water Bottle,Lifestyle,499
+P010,Travel Backpack,Lifestyle,1799
+P011,Running Shoes,Fashion,3499
+P012,Cotton T-Shirt,Fashion,699
+P013,LED Desk Lamp,Electronics,1199
+P014,External SSD 1TB,Electronics,6999
+P015,Printer Paper,Stationery,399
+P016,Filing Cabinet,Furniture,8999
+P017,Yoga Mat,Lifestyle,899
+P018,Smart Watch,Electronics,4999
+P019,Formal Shirt,Fashion,1599
+P020,Coffee Mug,Lifestyle,349
